@@ -17,11 +17,10 @@
            
            function getHumanChoice () {
             let userInput = prompt ("Rock, paper or scissors?");
-          
             const userInputLC = userInput.toLowerCase();
               return userInputLC;
            }
-           console.log(getHumanChoice())
+           //console.log(getHumanChoice())//
            let humanChoice = 0;
           let computerChoice = 0;
             
