@@ -1,31 +1,69 @@
 
-         
+          
 
            function getComputerChoice () {
          let randomizer = Math.floor(Math.random()* 3 )
           if (randomizer == 1) {
             return "rock"; 
         } 
-          else if (randomizer ==2) {
+          if (randomizer == 2) {
                 return "scissors"; 
             }
-          else {
+          if (randomizer == 0) {
             return "paper";
           }
            }
-
+         /*console.log(getComputerChoice());*/
            
            function getHumanChoice () {
             let userInput = prompt ("Rock, paper or scissors?");
             const userInputLC = userInput.toLowerCase();
               return userInputLC;
            }
-           //console.log(getHumanChoice())//
-           let humanChoice = 0;
-          let computerChoice = 0;
+           function playGame (){
             
-          function playRound (humanChoice,computerChoice) {
+           let humanScore = 0;
+           let computerScore = 0;
+          
 
+           function playRound (humanChoice,computerChoice) {
+             
+           if ((humanChoice === "rock" && computerChoice === "scissors") ||
+           (humanChoice === "scissors" && computerChoice === "paper") ||
+           (humanChoice === "paper" && computerChoice === "rock")) {
+             humanScore++;
+             console.log("You win. Humans are better than robots!");
+           }
+           else if ((humanChoice === "rock" && computerChoice === "paper") ||
+            (humanChoice === "scissors" && computerChoice === "rock") ||
+            (humanChoice === "paper" && computerChoice === "scissors")) {
+              computerScore++;
+              console.log("You lose. You loser...We're doomed...");
+            }
+            else if ((humanChoice === "paper" && computerChoice === "paper") ||
+            (humanChoice === "rock" && computerChoice === "rock") ||
+            (humanChoice === "scissors" && computerChoice === "scissors")) {
+              console.log("It's a draw...");
+              
+            }
+          else {
+              console.log("Invalid input...you are better than that.");
+            }
           }
+           const humanSelection = getHumanChoice();
+           const computerSelection = getComputerChoice();
             
-           //commit//
+
+           playRound(humanSelection, computerSelection);
+         
+           }
+            
+          console.log (playRound());
+          console.log (playRound());
+          console.log (playRound());
+          console.log (playRound());
+          console.log (playRound());
+          
+
+        
+           
