@@ -13,18 +13,18 @@
             return "paper";
           }
            }
-         /*console.log(getComputerChoice());*/
+         
            
            function getHumanChoice () {
             let userInput = prompt ("Rock, paper or scissors?");
             const userInputLC = userInput.toLowerCase();
               return userInputLC;
            }
-           function playGame (){
+           
             
            let humanScore = 0;
            let computerScore = 0;
-          
+           function playGame (){
 
            function playRound (humanChoice,computerChoice) {
              
@@ -58,11 +58,13 @@
          
            }
             
-          console.log (playRound());
-          console.log (playRound());
-          console.log (playRound());
-          console.log (playRound());
-          console.log (playRound());
+          console.log (playGame());
+          console.log (playGame());
+          console.log (playGame());
+          console.log (playGame());
+          console.log (playGame());
+
+          console.log ("Your results are" + " " + humanScore + ":" + computerScore)
           
 
         
